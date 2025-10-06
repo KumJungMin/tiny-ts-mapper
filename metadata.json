@@ -1,0 +1,249 @@
+{
+  "MetaType": {
+    "kind": "union",
+    "types": [
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "string"
+          }
+        }
+      },
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "number"
+          }
+        }
+      },
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "boolean"
+          }
+        }
+      },
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "literal"
+          },
+          "value": {
+            "kind": "union",
+            "types": [
+              {
+                "kind": "literal",
+                "value": null
+              },
+              {
+                "kind": "string"
+              },
+              {
+                "kind": "number"
+              },
+              {
+                "kind": "literal",
+                "value": false
+              },
+              {
+                "kind": "literal",
+                "value": true
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "enum"
+          },
+          "values": {
+            "kind": "array",
+            "elementType": {
+              "kind": "union",
+              "types": [
+                {
+                  "kind": "unknown"
+                },
+                {
+                  "kind": "unknown"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "array"
+          },
+          "elementType": {
+            "kind": "unknown"
+          }
+        }
+      },
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "union"
+          },
+          "types": {
+            "kind": "array",
+            "elementType": {
+              "kind": "unknown"
+            }
+          }
+        }
+      },
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "object"
+          },
+          "properties": {
+            "kind": "unknown"
+          },
+          "optional": {
+            "kind": "union",
+            "types": [
+              {
+                "kind": "unknown"
+              },
+              {
+                "kind": "array",
+                "elementType": {
+                  "kind": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "optional": [
+          "optional"
+        ]
+      },
+      {
+        "kind": "object",
+        "properties": {
+          "kind": {
+            "kind": "literal",
+            "value": "unknown"
+          }
+        }
+      }
+    ]
+  },
+  "User": {
+    "kind": "object",
+    "properties": {
+      "id": {
+        "kind": "number"
+      },
+      "name": {
+        "kind": "string"
+      },
+      "roles": {
+        "kind": "array",
+        "elementType": {
+          "kind": "enum",
+          "values": [
+            "admin",
+            "user",
+            "guest"
+          ]
+        }
+      },
+      "profile": {
+        "kind": "object",
+        "properties": {
+          "age": {
+            "kind": "unknown"
+          },
+          "nickname": {
+            "kind": "union",
+            "types": [
+              {
+                "kind": "unknown"
+              },
+              {
+                "kind": "unknown"
+              }
+            ]
+          }
+        },
+        "optional": [
+          "nickname"
+        ]
+      }
+    }
+  },
+  "UserDTO": {
+    "kind": "object",
+    "properties": {
+      "id": {
+        "kind": "number"
+      },
+      "name": {
+        "kind": "string"
+      },
+      "active": {
+        "kind": "enum",
+        "values": [
+          false,
+          true
+        ]
+      },
+      "joinedAt": {
+        "kind": "unknown"
+      }
+    }
+  },
+  "Role": {
+    "kind": "enum",
+    "values": [
+      "admin",
+      "user",
+      "guest"
+    ]
+  },
+  "Profile": {
+    "kind": "object",
+    "properties": {
+      "age": {
+        "kind": "number"
+      },
+      "nickname": {
+        "kind": "union",
+        "types": [
+          {
+            "kind": "unknown"
+          },
+          {
+            "kind": "string"
+          }
+        ]
+      }
+    },
+    "optional": [
+      "nickname"
+    ]
+  }
+}

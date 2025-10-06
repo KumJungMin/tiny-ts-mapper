@@ -1,0 +1,39 @@
+{
+  "name": "ts-tiny-mapper",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./transformer": {
+      "types": "./dist/core/transformer.d.ts",
+      "import": "./dist/core/transformer.js",
+      "require": "./dist/core/transformer.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && vite build",
+    "typecheck": "tsc --noEmit",
+    "release": "npm run build"
+  },
+  "dependencies": {
+    "typescript": "^5.4.5"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.13.5",
+    "@swc/core-darwin-arm64": "^1.13.20",
+    "@swc/wasm": "^1.13.20",
+    "@types/node": "^24.7.0",
+    "vite": "^5.3.1"
+  }
+}
