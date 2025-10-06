@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "allowJs": false,
+    "types": ["vite/client"],
+    "baseUrl": ".",
+    "paths": {
+      "ts-tiny-mapper": ["../../packages/ts-tiny-mapper/src/index.ts"],
+      "ts-tiny-mapper/*": ["../../packages/ts-tiny-mapper/src/*"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}
