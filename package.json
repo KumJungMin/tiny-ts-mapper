@@ -1,31 +1,24 @@
 {
   "name": "tiny-ts-mapper",
-  "version": "0.1.0",
-  "description": "Ultra-light TS toolkit for safe DTO↔Domain mapping (schemas, codecs, safeParse/Encode/Decode).",
-  "license": "MIT",
+  "private": true,
+  "version": "1.0.0",
   "type": "module",
-  "main": "dist/index.cjs",
-  "module": "dist/index.js",
-  "types": "dist/index.d.ts",
-  "exports": {
-    ".": {
-      "require": "./dist/index.cjs",
-      "import": "./dist/index.js",
-      "types": "./dist/index.d.ts"
-    }
-  },
-  "files": [
-    "dist"
+  "workspaces": [
+    "apps/*",
+    "packages/*"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
-    "test": "vitest",
-    "lint": "eslint \"src/**/*.{ts,tsx}\"",
-    "format": "prettier -w \"src/**/*.{ts,tsx}\"",
-    "benchmark": "tsx ./src/demo/benchmark.ts"
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "typecheck": "turbo typecheck",
+    "release": "turbo run release"
   },
   "devDependencies": {
-    "tsx": "^4.20.6"
+    "@swc/cli": "^0.7.8",
+    "@swc/core": "^1.13.5",
+    "eslint": "^9.37.0",
+    "prettier": "^3.6.2",
+    "turbo": "^2.1.3",
+    "typescript": "^5.9.3"
   }
 }
