@@ -22,7 +22,8 @@
   ],
   "sideEffects": false,
   "scripts": {
-    "build": "tsc -p tsconfig.build.json && vite build",
+    "generate:metadata": "node dist/scripts/generate-metadata.js",
+    "build": "tsc -p tsconfig.build.json && node dist/scripts/generate-metadata.js && vite build",
     "typecheck": "tsc --noEmit",
     "release": "npm run build"
   },

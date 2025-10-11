@@ -1,8 +1,8 @@
 import fs from 'fs';
 import path from 'path';
 import * as swc from '@swc/core';
-import { emitCheck } from './emitter';
-import type { MetaType } from './types';
+import { emitCheck } from './emitter.js';
+import type { MetaType } from './types.js';
 
 function loadMetadata(cwd: string): Record<string, MetaType> {
   const file = path.resolve(cwd, 'metadata.json');

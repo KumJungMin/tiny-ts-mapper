@@ -8,8 +8,8 @@ import {
   eq,
   lit,
   member,
-} from './ast-utils';
-import type { MetaType } from './types';
+} from './ast-utils.js';
+import type { MetaType } from './types.js';
 
 export function emitCheck(meta: MetaType, input: any): any {
   switch (meta.kind) {

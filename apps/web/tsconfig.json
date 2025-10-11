@@ -7,6 +7,9 @@
     "baseUrl": ".",
     "paths": {
       "ts-tiny-mapper": ["../../packages/ts-tiny-mapper/src/index.ts"],
+      "ts-tiny-mapper/transformer": [
+        "../../packages/ts-tiny-mapper/src/core/transformer.ts"
+      ],
       "ts-tiny-mapper/*": ["../../packages/ts-tiny-mapper/src/*"]
     }
   },

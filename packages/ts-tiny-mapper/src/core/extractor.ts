@@ -1,6 +1,6 @@
 import ts from 'typescript';
-import { MetaType } from './types';
-import { isLiteral, primitiveOf } from './literal-utils';
+import { MetaType } from './types.js';
+import { isLiteral, primitiveOf } from './literal-utils.js';
 
 export function extractMeta(
   type: ts.Type,
